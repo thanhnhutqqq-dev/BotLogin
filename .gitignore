@@ -1,0 +1,13 @@
+# Sensitive files (DO NOT PUSH)
+config.json
+service-account-key.json
+
+# Node stuff
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# System files
+.DS_Store
+Thumbs.db
